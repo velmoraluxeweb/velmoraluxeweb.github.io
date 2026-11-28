@@ -549,3 +549,58 @@ main.not-found .button-primary:hover,main.not-found .button-primary:focus-visibl
 @media (max-width:700px){.gf-search{margin-right:.15rem}}
 @media (max-width:380px){.gf-search-toggle{padding:.45rem .6rem;gap:.3rem}}
 /* ===== end of product search ===== */
+
+/* ===== Home page refresh (Nov 2026): smaller hero, Grace's Picks carousel, collection intro image, notification box ===== */
+/* Hero: title 65% of its old size (a font size typed in Home.json still wins). The rose arch moved to the About section.
+   With hero.heroImage the picture fills the hero, pinned bottom right; the script sets the height (see GfHero). */
+.hero{min-height:0;padding:clamp(2.5rem,5vw,4.5rem) 0 clamp(1.25rem,2.5vw,2.25rem)}
+.hero-inner{display:block}
+.hero h1{font-size:calc(clamp(2.925rem,6.5vw,6.11rem)*var(--gf-fit,1))}
+.hero .eyebrow{font-size:calc(.7rem*var(--gf-fit,1))}
+.hero-intro{font-size:calc(clamp(.98rem,1.7vw,1.12rem)*var(--gf-fit,1))}
+.hero.has-image{padding:0;overflow:hidden;background:var(--gf-hero-image) right bottom/cover no-repeat,hsl(var(--gf-hero-start,var(--background)))}
+.hero.has-image .hero-inner{position:relative;height:100%}
+.hero.has-image .hero-copy{position:absolute;left:0;top:0;width:50%;max-width:none;box-sizing:border-box;padding:clamp(1.5rem,3vw,2.5rem) 1.5rem clamp(1.5rem,3vw,2.5rem) 0}
+.hero.has-image h1{margin:.9rem 0 1rem}
+@media(max-width:700px){
+.hero{padding:2.5rem 0 1.2rem}
+.hero h1{font-size:calc(clamp(2.925rem,13vw,4.55rem)*var(--gf-fit,1))}
+.hero.has-image{padding:0}
+.hero.has-image .hero-copy{width:100%;padding:1.75rem 0 .75rem}
+}
+@media(max-width:420px){.hero h1{font-size:calc(2.73rem*var(--gf-fit,1))}}
+
+/* About: the gold-bar arch window with the rose (moved from the hero). */
+#about .story-arch{display:flex;justify-content:center;align-items:center}
+#about .gf-arch-wrap{position:relative;width:min(100%,24rem)}
+/* The pale band outside the gold bars fades out to the arch's edge (a soft mask). The note card sits outside
+   the arch element, so the fade never touches it; the card's see-through background still shows the fade. */
+#about .gf-arch-wrap .hero-portrait{width:100%;justify-self:auto;box-shadow:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 82 100' preserveAspectRatio='none'%3E%3Cfilter id='f' x='-10%25' y='-10%25' width='120%25' height='120%25'%3E%3CfeGaussianBlur stdDeviation='.55'/%3E%3C/filter%3E%3Cpath d='M39.36 1.4H42.64A37.96 36.6 0 0 1 80.6 38V92A5.16 6.6 0 0 1 75.44 98.6H6.56A5.16 6.6 0 0 1 1.4 92V38A37.96 36.6 0 0 1 39.36 1.4Z' fill='%23fff' filter='url%28%23f%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 82 100' preserveAspectRatio='none'%3E%3Cfilter id='f' x='-10%25' y='-10%25' width='120%25' height='120%25'%3E%3CfeGaussianBlur stdDeviation='.55'/%3E%3C/filter%3E%3Cpath d='M39.36 1.4H42.64A37.96 36.6 0 0 1 80.6 38V92A5.16 6.6 0 0 1 75.44 98.6H6.56A5.16 6.6 0 0 1 1.4 92V38A37.96 36.6 0 0 1 39.36 1.4Z' fill='%23fff' filter='url%28%23f%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+@media(max-width:700px){#about .story-arch{margin-bottom:2.5rem}#about .gf-arch-wrap{width:72%;margin-right:1rem}}
+
+/* Grace's Picks: 4 / 3 / 2 / 1 cards across (the script reads --gf-pp). */
+.gf-picks{padding:clamp(2.75rem,5vw,4.5rem) 0 0}
+.gf-picks-title{text-align:center;color:hsl(var(--gf-picks-title,var(--gf-col-title,var(--foreground))));font-family:var(--app-font-serif);font-weight:400;letter-spacing:-.03em;line-height:1;font-size:clamp(2.2rem,4.5vw,3.6rem);margin:0 0 clamp(1.25rem,3vw,2rem)}
+.gf-picks-title:after{content:"";display:block;width:3.5rem;height:1px;margin:.9rem auto 0;background:hsl(var(--gf-picks-line,var(--accent)))}
+.gf-picks .gf-picks-view{--gf-pp:4;--gf-gap:1rem;padding:0;overflow-x:clip;overflow-y:visible}
+@media(max-width:1100px){.gf-picks .gf-picks-view{--gf-pp:3;--gf-gap:.8rem}}
+@media(max-width:700px){.gf-picks .gf-picks-view{--gf-pp:2;--gf-gap:.7rem}}
+@media(max-width:480px){.gf-picks .gf-picks-view{--gf-pp:1;max-width:21rem;margin-inline:auto}}
+.gf-picks-track{display:flex;align-items:stretch;gap:var(--gf-gap);touch-action:pan-y;transform:translateX(calc(var(--gf-i,0)*(-100% - var(--gf-gap))/var(--gf-pp) + var(--gf-dx,0px)));transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.gf-picks-track.is-dragging{transition:none}
+.gf-picks-slide{flex:0 0 calc((100% - (var(--gf-pp) - 1)*var(--gf-gap))/var(--gf-pp));min-width:0;display:flex}
+.gf-picks-slide>.product-card{flex:1 1 auto;width:100%}
+.gf-picks-slide>.product-card:not(:hover){transform:none}
+.gf-picks img{-webkit-user-drag:none;user-select:none}
+.gf-picks-nav{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1.4rem}
+.gf-picks-btn{width:2.6rem;height:2.6rem;padding:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;background:hsl(var(--gf-picks-arrow-bg,0 0% 100% / .9));color:hsl(var(--gf-picks-arrow,var(--foreground)));border:1px solid hsl(var(--gf-picks-arrow-border,var(--border)));box-shadow:0 2px 10px rgba(0,0,0,.16);transition:transform .15s}
+.gf-picks-btn:hover{transform:scale(1.06)}
+.gf-picks-dots{display:flex;align-items:center;gap:.15rem}
+.gf-picks-dot{width:1.4rem;height:1.4rem;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.gf-picks-dot:before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:hsl(var(--gf-picks-dot,0 0% 100% / .45));transition:transform .15s}
+.gf-picks-dot[aria-current=true]:before{background:hsl(var(--gf-picks-dot-on,var(--accent)));transform:scale(1.3)}
+@media(prefers-reduced-motion:reduce){.gf-picks-track{transition:none}}
+
+/* Notification box colours (Home.json notifications). */
+.toast{background:hsl(var(--gf-toast-bg,var(--foreground)));color:hsl(var(--gf-toast-text,var(--background)))}
+/* ===== end of home page refresh ===== */

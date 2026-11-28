@@ -156,7 +156,7 @@
     }
   },
   "hero": {
-    "$comment": "THE BIG OPENING SECTION: small label, big title (the second part is the coloured emphasis), intro, and the rose picture with its note.",
+    "$comment": "THE BIG OPENING SECTION: small label, big title (the second part is the coloured emphasis), intro, and the hero picture. heroImage fills the section, pinned to its bottom right corner, where the picture's main graphic goes (right 50% of the width, bottom 45% of the height). Wider screens: the words stay in the left half and the section is between half and all of the picture's height (no more than the top 50% is cut). Phones: the words stay in the top 55% and the section may grow taller to fit them, cutting no more than the left 45%. The words shrink if they still do not fit. Leave heroImage \"\" for the plain background colours below.",
     "backgroundStartColor": "#fff8f4",
     "backgroundStartOpacity": 1,
     "backgroundEndColor": "#f6e9ed",
@@ -183,24 +183,7 @@
     "introFontSize": "default",
     "introColor": "#806670",
     "introOpacity": 1,
-    "image": "/assets/header_pink_rose1.jpg",
-    "imageAlt": "A blush pink rose, the signature flower of Velmora GRACEFUL Concepts",
-    "portraitFrameBackgroundColor": "#f0e0e4",
-    "portraitFrameBackgroundOpacity": 1,
-    "noteText": "Beauty for the feeling.",
-    "noteFont": "default",
-    "noteFontSize": "default",
-    "noteColor": "#806670",
-    "noteOpacity": 1,
-    "noteBackgroundColor": "#fffaf8",
-    "noteBackgroundOpacity": 0.902,
-    "noteBorderColor": "#e5cfd5",
-    "noteBorderOpacity": 1,
-    "noteSmallText": "Velmora GRACEFUL Concepts · 2026",
-    "noteSmallFont": "default",
-    "noteSmallFontSize": "default",
-    "noteSmallColor": "#b54863",
-    "noteSmallOpacity": 1
+    "heroImage": "/assets/vgc_hero.png"
   },
   "marquee": {
     "$comment": "THE SCROLLING BANNER UNDER THE OPENING SECTION. 'items' are the words that scroll. bannerHeight: 'default' keeps today's height, or type a height such as 3rem.",
@@ -223,6 +206,40 @@
     "lineOpacity": 1,
     "bannerHeight": "default"
   },
+  "topPicks": {
+    "$comment": "GRACE'S PICKS: a sliding row of products between the scrolling banner and the collection (4 across on wide screens, 3, 2, then 1 on phones). 'items' lists product ids in square brackets, in order, the same ids as in the category files, for example [\"fragrances-001\", \"body-wash-002\"]. Ids that do not exist or are Temporarily Unavailable are skipped; an empty list [] hides the whole section. The cards look like the category-page cards (Home.json categoryPages).",
+    "items": [
+      "fragrances-001",
+      "fragrances-002",
+      "body-lotion-001",
+      "hair-001",
+      "accessories-001",
+      "face-001"
+    ],
+    "titleText": "Grace's Picks",
+    "titleFont": "default",
+    "titleFontSize": "default",
+    "titleColor": "#fff8f4",
+    "titleOpacity": 1,
+    "titleLineColor": "#d4ad55",
+    "titleLineOpacity": 1,
+    "arrowButtons": {
+      "$comment": "THE ARROWS UNDER THE ROW (they only show when there are more picks than fit across).",
+      "arrowColor": "#3f4d46",
+      "arrowOpacity": 1,
+      "backgroundColor": "#fffaf8",
+      "backgroundOpacity": 0.902,
+      "borderColor": "#d4ad55",
+      "borderOpacity": 1
+    },
+    "dots": {
+      "$comment": "THE DOTS BETWEEN THE ARROWS: one per position; activeDotColor marks where you are.",
+      "dotColor": "#fff8f4",
+      "dotOpacity": 0.451,
+      "activeDotColor": "#d4ad55",
+      "activeDotOpacity": 1
+    }
+  },
   "collection": {
     "$comment": "HEADING ABOVE THE CATEGORY CARDS, then the cards' shared colours. Each card's words and picture are edited in the Categories folder.",
     "eyebrowText": "Take your pick",
@@ -237,11 +254,6 @@
     "titleFontSize": "default",
     "titleColor": "#fff8f4",
     "titleOpacity": 1,
-    "introText": "From a familiar fragrance to a new hair color for a special day, browse the collection at your own pace.",
-    "introFont": "default",
-    "introFontSize": "default",
-    "introColor": "#fff8f4",
-    "introOpacity": 1,
     "cards": {
       "$comment": "COLOURS SHARED BY EVERY CATEGORY CARD on the home page. A card file in SiteEdit/Categories that says \"default\" for titleColor, titleColorOpacity, backgroundColor or backgroundColorOpacity uses these; a card file with its own value there uses its own.",
       "titleColor": "#864f5d",
@@ -533,7 +545,7 @@
     }
   },
   "about": {
-    "$comment": "THE ABOUT SECTION: picture with its tag on the left, story on the right. 'paragraphs' is a list of paragraphs (they share one font, size and colour).",
+    "$comment": "THE ABOUT SECTION: the gold-bar arch window with its picture and small note card on the left, story on the right. 'paragraphs' is a list of paragraphs (they share one font, size and colour). The note card shows noteText and noteSmallText; leave both \"\" to hide it.",
     "eyebrowText": "A little about us",
     "eyebrowFont": "default",
     "eyebrowFontSize": "default",
@@ -562,17 +574,24 @@
     "signatureFontSize": "default",
     "signatureColor": "#b54863",
     "signatureOpacity": 1,
-    "image": "/assets/header_pink_rose2.jpg",
-    "imageAlt": "A pink rose beside the Velmora GRACEFUL Concepts story",
-    "photoPanelBackgroundColor": "#f4dfe6",
-    "photoPanelBackgroundOpacity": 1,
-    "tagText": "From Asaba, with care",
-    "tagFont": "default",
-    "tagFontSize": "default",
-    "tagColor": "#fff8f4",
-    "tagOpacity": 1,
-    "tagBackgroundColor": "#3f4d46",
-    "tagBackgroundOpacity": 1
+    "image": "/assets/header_pink_rose1.jpg",
+    "imageAlt": "A blush pink rose, the signature flower of Velmora GRACEFUL Concepts",
+    "portraitFrameBackgroundColor": "#f0e0e4",
+    "portraitFrameBackgroundOpacity": 1,
+    "noteText": "Beauty for the feeling.",
+    "noteFont": "default",
+    "noteFontSize": "default",
+    "noteColor": "#806670",
+    "noteOpacity": 1,
+    "noteBackgroundColor": "#fffaf8",
+    "noteBackgroundOpacity": 0.902,
+    "noteBorderColor": "#e5cfd5",
+    "noteBorderOpacity": 1,
+    "noteSmallText": "Velmora GRACEFUL Concepts · 2026",
+    "noteSmallFont": "default",
+    "noteSmallFontSize": "default",
+    "noteSmallColor": "#b54863",
+    "noteSmallOpacity": 1
   },
   "contact": {
     "$comment": "THE CONTACT PANEL. 'links' is the list of contact buttons: each has a type, a label (the words shown) and a url. Copy a { ... } to add another. All links share one font, size and colours.",
@@ -651,6 +670,21 @@
     "backgroundOpacity": 1,
     "dividerColor": "#fffaf8",
     "dividerOpacity": 0.18
+  },
+  "notifications": {
+    "$comment": "THE BRIEF BOX THAT POPS UP IN THE MIDDLE OF THE SCREEN for a moment (on every page). {item} is replaced by the product's name. Leave a message empty (\"\") to show no box for that event. paymentConfirmedText shows on the after-payment page when a successful payment empties the cart. showSeconds: how long the box stays, from 0.8 to 15 (built-in 2.4). The gold border uses goldBars.",
+    "addedText": "{item} added to your cart",
+    "maxInCartText": "{item}: the most available is already in your cart",
+    "removedText": "{item} removed from your cart",
+    "cartClearedText": "Your cart is clear",
+    "paymentConfirmedText": "Thank you! Your payment is confirmed.",
+    "font": "default",
+    "fontSize": "default",
+    "textColor": "#fff8f4",
+    "textOpacity": 1,
+    "backgroundColor": "#3f4d46",
+    "backgroundOpacity": 1,
+    "showSeconds": 2.4
   },
   "notFoundPage": {
     "$comment": "THE PAGE-NOT-FOUND (404) SCREEN, shown when someone opens a web address that doesn't exist on the site. eyebrowText is the small line at the top (eyebrowLineColor is the short line before it), headingText is the big number, messageText is the sentence under it, and button is the Return home button. Each part has its own font, size, colour and opacity. backgroundColor is the colour behind all of it, between the menu and the footer. Write \"default\" for any colour to keep the normal look: the background then uses basePalette pageBackgroundColor, and the button uses the otherButtons colours.",
