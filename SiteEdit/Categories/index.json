@@ -1,23 +1,19 @@
 [
   {
-    "folder": "accessories",
-    "file": "Accessories.json"
+    "folder": "sprays",
+    "file": "Sprays.json"
   },
   {
-    "folder": "makeup",
-    "file": "Makeup.json"
+    "folder": "roll-ons",
+    "file": "Roll-ons.json"
   },
   {
-    "folder": "fragrances",
-    "file": "Fragrances.json"
+    "folder": "oils",
+    "file": "Oils.json"
   },
   {
-    "folder": "hair-care",
-    "file": "Hair-Care.json"
-  },
-  {
-    "folder": "face-care",
-    "file": "Face-Care.json"
+    "folder": "mens",
+    "file": "Mens.json"
   },
   {
     "folder": "body-care",

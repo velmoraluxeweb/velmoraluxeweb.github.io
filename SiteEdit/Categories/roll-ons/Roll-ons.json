@@ -1,0 +1,13 @@
+{
+  "slug": "roll-ons",
+  "label": "Roll-Ons",
+  "title": "Roll-Ons",
+  "titleColor": "default",
+  "backgroundColor": "default",
+  "description": "A signature scent for every mood.",
+  "image": "/SiteEdit/roll-ons/roll-on_example.jpg",
+  "folder": "roll-ons",
+  "productsFile": "/SiteEdit/roll-ons/Roll-ons.json",
+  "backgroundColorOpacity": "default",
+  "titleColorOpacity": "default"
+}

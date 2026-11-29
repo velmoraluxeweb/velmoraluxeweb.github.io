@@ -1,0 +1,13 @@
+{
+  "slug": "sprays",
+  "label": "Body Sprays",
+  "title": "Body Sprays",
+  "titleColor": "default",
+  "backgroundColor": "default",
+  "description": "A signature scent for every mood.",
+  "image": "/SiteEdit/sprays/spray_example.jpg",
+  "folder": "sprays",
+  "productsFile": "/SiteEdit/sprays/Sprays.json",
+  "backgroundColorOpacity": "default",
+  "titleColorOpacity": "default"
+}

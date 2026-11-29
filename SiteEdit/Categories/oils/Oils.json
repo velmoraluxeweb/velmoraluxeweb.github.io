@@ -1,0 +1,14 @@
+
+{
+  "slug": "oils",
+  "label": "Oils",
+  "title": "Oils",
+  "titleColor": "default",
+  "backgroundColor": "default",
+  "description": "A signature scent for every mood.",
+  "image": "/SiteEdit/oils/oil_example.jpg",
+  "folder": "oils",
+  "productsFile": "/SiteEdit/oils/Oils.json",
+  "backgroundColorOpacity": "default",
+  "titleColorOpacity": "default"
+}
