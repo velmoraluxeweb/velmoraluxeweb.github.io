@@ -2,15 +2,15 @@
   "products": [
     {
       "id": "mens-cologne-001",
-      "variants": [
-        { "id": "mens-cologne-001-black", "image": "/SiteEdit/mens/boos-black.jpg", "swatch": "#000000" },
-        { "id": "mens-cologne-001-white", "image": "/SiteEdit/mens/boos-white.jpg", "swatch": "#FFFFFF" }
-      ]
+      "image": "/SiteEdit/mens/asad_product.webp",
+      "gallery": [ "/SiteEdit/mens/asad_hand.jpeg" ]
     },
     {
       "id": "mens-cologne-002",
-      "image": "/SiteEdit/mens/asad_product.webp",
-      "gallery": [ "/SiteEdit/mens/asad_hand.jpeg" ]
+      "variants": [
+        { "id": "mens-cologne-002-black", "image": "/SiteEdit/mens/boos-black.jpg", "swatch": "#000000" },
+        { "id": "mens-cologne-002-white", "image": "/SiteEdit/mens/boos-white.jpg", "swatch": "#FFFFFF" }
+      ]
     },
     {
       "id": "mens-cologne-003",
