@@ -632,3 +632,5 @@ html.gf-has-bg body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-
 #about:before{--gf-band:hsl(var(--gf-band-about,var(--background)))}
 #contact:before{--gf-band:hsl(var(--gf-band-contact,var(--background)))}
 #collection{border-style:solid;border-width:var(--gf-bar-md) 0;border-image:var(--gf-gold-line) 10 stretch;border-image-outset:0 100vmax}
+/* Space under Grace's Picks so its cards, arrows and dots stop well above the Collection band's gold bar. */
+#picks.gf-picks{padding-bottom:clamp(2.75rem,5vw,4.5rem)}
