@@ -621,4 +621,14 @@ main.not-found .button-primary:hover,main.not-found .button-primary:focus-visibl
    pageBackgroundColor. */
 html.gf-has-bg body{background-color:transparent}
 html.gf-has-bg body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-color:hsl(var(--background));background-image:var(--gf-site-bg);background-position:center;background-repeat:repeat;background-size:min(var(--gf-bg-w,100000px),max(100vw,calc(100vh*var(--gf-bg-r,1.5)))) auto;background-size:min(var(--gf-bg-w,100000px),max(100vw,calc(100lvh*var(--gf-bg-r,1.5)))) auto}
-#collection{background-color:hsl(var(--gf-col-bg,0 0% 0% / 0));box-shadow:0 0 0 100vmax hsl(var(--gf-col-bg,0 0% 0% / 0));clip-path:inset(0 -100vmax)}
+/* Home page section bands: each of Grace's Picks, Collection, About and Contact paints its own colour
+   (Home.json <group>.backgroundColor / backgroundOpacity, "default" = pageBackgroundColor) across the full
+   screen width. Where a band is see-through, the background picture shows. The Collection band has gold
+   bars on its top and bottom edges. border-image-outset paints past the sides without causing sideways scroll. */
+#picks,#collection,#about,#contact{position:relative}
+#picks:before,#collection:before,#about:before,#contact:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-image:linear-gradient(var(--gf-band),var(--gf-band)) fill 0/0/0 100vmax}
+#picks:before{--gf-band:hsl(var(--gf-band-picks,var(--background)))}
+#collection:before{--gf-band:hsl(var(--gf-band-collection,0 0% 0% / 0))}
+#about:before{--gf-band:hsl(var(--gf-band-about,var(--background)))}
+#contact:before{--gf-band:hsl(var(--gf-band-contact,var(--background)))}
+#collection{border-style:solid;border-width:var(--gf-bar-md) 0;border-image:var(--gf-gold-line) 10 stretch;border-image-outset:0 100vmax}
