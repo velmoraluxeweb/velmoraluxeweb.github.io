@@ -216,6 +216,7 @@
       "spray-003",
       "mens-cologne-002"
     ],
+    "titleFrame": "assets/vgc_picks_plaque.png",
     "titleText": "Grace's Picks",
     "titleFont": "default",
     "titleFontSize": "default",
