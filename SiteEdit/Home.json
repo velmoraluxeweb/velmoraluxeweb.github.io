@@ -207,14 +207,14 @@
     "bannerHeight": "default"
   },
   "topPicks": {
-    "$comment": "GRACE'S PICKS: a sliding row of products between the scrolling banner and the collection (4 across on wide screens, 3, 2, then 1 on phones). 'items' lists product ids in square brackets, in order, the same ids as in the category files, for example [\"fragrances-001\", \"body-wash-002\"]. Ids that do not exist or are Temporarily Unavailable are skipped; an empty list [] hides the whole section. The cards look like the category-page cards (Home.json categoryPages).",
+    "$comment": "GRACE'S PICKS: a sliding row of products between the scrolling banner and the collection (6 across on the widest screens, then 5, 4, 3, and 2 on phones). 'items' lists product ids in square brackets, in order, the same ids as in the category files, for example [\"fragrances-001\", \"body-wash-002\"]. Ids that do not exist or are Temporarily Unavailable are skipped; an empty list [] hides the whole section. The cards look like the category-page cards (Home.json categoryPages).",
     "items": [
       "spray-001",
       "spray-002",
       "roll-on-001",
       "spray-004",
       "spray-003",
-      "mens-002"
+      "mens-cologne-002"
     ],
     "titleText": "Grace's Picks",
     "titleFont": "default",
