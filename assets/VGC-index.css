@@ -582,6 +582,12 @@ main.not-found .button-primary:hover,main.not-found .button-primary:focus-visibl
 .gf-picks{padding:clamp(2.75rem,5vw,4.5rem) 0 0}
 .gf-picks-title{text-align:center;color:hsl(var(--gf-picks-title,var(--gf-col-title,var(--foreground))));font-family:var(--app-font-serif);font-weight:400;letter-spacing:-.03em;line-height:1;font-size:clamp(2.2rem,4.5vw,3.6rem);margin:0 0 clamp(1.25rem,3vw,2rem)}
 .gf-picks-title:after{content:"";display:block;width:3.5rem;height:1px;margin:.9rem auto 0;background:hsl(var(--gf-picks-line,var(--accent)))}
+/* Title plaque (Home.json topPicks.titleFrame): the picture sits behind the title, whose words are centred in the
+   plaque's white space (about the middle 44% of the width) and sized with the plaque. The gold line is not shown. */
+.gf-picks-plaque{position:relative;width:min(100%,44rem);margin:0 auto clamp(.5rem,1.5vw,1.25rem);container-type:inline-size}
+.gf-picks-plaque img{display:block;width:100%;height:auto;user-select:none;pointer-events:none}
+.gf-picks-plaque .gf-picks-title{position:absolute;left:50%;top:50.5%;transform:translate(-50%,-50%);width:44%;margin:0;white-space:nowrap;font-size:6.2cqw;line-height:1}
+.gf-picks-plaque .gf-picks-title:after{display:none}
 .gf-picks .gf-picks-view{--gf-pp:6;--gf-gap:.9rem;padding:0;overflow-x:clip;overflow-y:visible}
 @media(max-width:1400px){.gf-picks .gf-picks-view{--gf-pp:5}}
 @media(max-width:1100px){.gf-picks .gf-picks-view{--gf-pp:4;--gf-gap:.8rem}}
