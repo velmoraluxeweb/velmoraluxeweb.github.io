@@ -17,6 +17,7 @@
   },
   "basePalette": {
     "$comment": "BASE COLOURS for the whole site. Anything without its own colour below uses these. The cart and each category page can override them inside their own files.",
+    "backgroundImage": "vgc_background.webp",
     "pageBackgroundColor": "#4a5f44",
     "pageBackgroundOpacity": 1,
     "mainTextColor": "#3f4d46",
@@ -242,7 +243,9 @@
     }
   },
   "collection": {
-    "$comment": "HEADING ABOVE THE CATEGORY CARDS, then the cards' shared colours. Each card's words and picture are edited in the Categories folder.",
+    "$comment": "Background colour for the collection section. HEADING ABOVE THE CATEGORY CARDS, then the cards' shared colours. Each card's words and picture are edited in the Categories folder.",
+    "backgroundColor": "default",
+    "backgroundOpacity": 0,
     "eyebrowText": "Take your pick",
     "eyebrowFont": "default",
     "eyebrowFontSize": "default",
@@ -253,7 +256,7 @@
     "titleText": "Find what makes you feel like you.",
     "titleFont": "default",
     "titleFontSize": "default",
-    "titleColor": "#fff8f4",
+    "titleColor": "#4B303E",
     "titleOpacity": 1,
     "cards": {
       "$comment": "COLOURS SHARED BY EVERY CATEGORY CARD on the home page. A card file in SiteEdit/Categories that says \"default\" for titleColor, titleColorOpacity, backgroundColor or backgroundColorOpacity uses these; a card file with its own value there uses its own.",

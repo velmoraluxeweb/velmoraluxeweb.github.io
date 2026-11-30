@@ -2,11 +2,13 @@
   "products": [
     {
       "id": "mens-cologne-001",
+      "subcategory": "body-sprays",
       "image": "/SiteEdit/mens/asad_product.webp",
       "gallery": [ "/SiteEdit/mens/asad_hand.jpeg" ]
     },
     {
       "id": "mens-cologne-002",
+      "subcategory": "body-sprays",
       "variants": [
         { "id": "mens-cologne-002-black", "image": "/SiteEdit/mens/boos-black.jpg", "swatch": "#000000" },
         { "id": "mens-cologne-002-white", "image": "/SiteEdit/mens/boos-white.jpg", "swatch": "#FFFFFF" }
@@ -14,6 +16,7 @@
     },
     {
       "id": "mens-cologne-003",
+      "subcategory": "body-sprays",
       "image": "/SiteEdit/mens/afnan_9pm.webp"
     }
   ],
