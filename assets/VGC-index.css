@@ -614,3 +614,11 @@ main.not-found .button-primary:hover,main.not-found .button-primary:focus-visibl
 /* Notification box colours (Home.json notifications). */
 .toast{background:hsl(var(--gf-toast-bg,var(--foreground)));color:hsl(var(--gf-toast-text,var(--background)))}
 /* ===== end of home page refresh ===== */
+
+/* Site background picture (Home.json basePalette.backgroundImage) and collection band colour.
+   The picture covers the screen like "cover" but is never drawn larger than its own pixel size
+   and never stretched; on screens bigger than the picture it repeats, centred. It sits above
+   pageBackgroundColor. */
+html.gf-has-bg body{background-color:transparent}
+html.gf-has-bg body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-color:hsl(var(--background));background-image:var(--gf-site-bg);background-position:center;background-repeat:repeat;background-size:min(var(--gf-bg-w,100000px),max(100vw,calc(100vh*var(--gf-bg-r,1.5)))) auto;background-size:min(var(--gf-bg-w,100000px),max(100vw,calc(100lvh*var(--gf-bg-r,1.5)))) auto}
+#collection{background-color:hsl(var(--gf-col-bg,0 0% 0% / 0));box-shadow:0 0 0 100vmax hsl(var(--gf-col-bg,0 0% 0% / 0));clip-path:inset(0 -100vmax)}
