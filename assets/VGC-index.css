@@ -634,3 +634,8 @@ html.gf-has-bg body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-
 #collection{border-style:solid;border-width:var(--gf-bar-md) 0;border-image:var(--gf-gold-line) 10 stretch;border-image-outset:0 100vmax}
 /* Space under Grace's Picks so its cards, arrows and dots stop well above the Collection band's gold bar. */
 #picks.gf-picks{padding-bottom:clamp(2.75rem,5vw,4.5rem)}
+/* Category pages paint their own page background (Home.json categoryPages > basePalette > pageBackgroundColor and
+   pageBackgroundOpacity, or the category file's own) over the site background picture. The picture shows on a
+   category page only where that opacity is below 1. This is separate from the home page Collection band
+   (Home.json collection.backgroundColor / backgroundOpacity). */
+html.gf-has-bg main[data-gf-cat]:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:hsl(var(--background))}
