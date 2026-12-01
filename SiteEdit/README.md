@@ -7,16 +7,13 @@ This folder contains the content that can be edited without touching the app mac
 - `Home.json` — home-page wording, hero/story images and text, collection heading, and contact copy.
 - `Cart.json` — the cart page, checkout form and payment-result page.
 - `Legal.json`, `terms.md`, `privacy.md` — the Terms and Conditions and Privacy Policy pages (see "Legal pages" below).
-- `Accessories/`, `Blouses/`, `Combos/`, `Dresses/`, `Makeup/`, `Pants/`, `Shirts/`, `Shoes/`, `Shorts/`, `Skirts/`, `Vests/` — one folder per collection. Each contains its product JSON file and product images.
-- `Categories/` — **advanced category-card configuration for the site owner.**
+- `Categories/` — one folder per collection, such as `Categories/sprays/`. Each holds that collection's one JSON file (its home page card, its products list and its page style) and all of its product photos. `Categories/index.json` lists the collections.
 
-> **Don't touch the `SiteEdit/Categories` folder unless you know what you're doing.**
-
-The `Categories/index.json` file controls which collection cards appear on the home page and their order. Each entry points to a matching folder and category-card JSON file. To add or remove a collection card, create or remove its matching folder and add or remove its entry in `index.json`; copy an existing category-card JSON file as a starting point, then update its `folder`, `productsFile`, `slug`, `label`, `title`, `titleColor`, `backgroundColor`, `description`, and `image` paths. Put `titleColor` and `backgroundColor` directly below `title`; use CSS hex colors such as `#864f5d` and `#fffaf8`. The category-card `image` should point to an image in the matching product folder, such as `/SiteEdit/Blouses/green_blouse.webp`. The `productsFile` should point to that collection's product JSON file. Keep `slug` stable after the page is published because it is part of the collection URL.
+The `Categories/index.json` file controls which collection cards appear on the home page and their order. Each entry names a collection's folder and its JSON file. To add a collection, make a new folder in `Categories/`, copy an existing collection's JSON file into it as a starting point, put the new collection's photos beside it, and add an entry to `index.json`; then update the file's `folder`, `slug`, `label`, `title`, `description`, `image` and `products`. To remove a collection, remove its entry from `index.json` (and its folder, if you no longer want it). Photo paths start with the collection's folder, such as `/SiteEdit/Categories/sprays/red_diamond.avif`. Keep `slug` stable after the page is published because it is part of the collection URL.
 
 ## Editing products
 
-Inside each category folder, open the category JSON file and edit its `products` list. To remove a product, delete its whole `{ ... }` entry. To add a product, copy an existing product entry and change its values. Keep `id` unique and use an image path beginning with `/SiteEdit/`. For normal apparel sizes, use `"sizes": ["S","M","L","XL"]`; these appear as buttons. For footwear or any product that needs a menu, use `"dropsizes": ["35","36","37","38"]` instead; these appear in a dropdown. Do not use both fields on the same product. A product with neither field does not require a size before adding to cart.
+Inside each collection folder in `Categories/`, open the collection's JSON file and edit its `products` list, which comes right after the card details. To remove a product, delete its whole `{ ... }` entry. To add a product, copy an existing product entry and change its values. Keep `id` unique and use an image path beginning with `/SiteEdit/Categories/<folder>/`, with the photo saved in that same folder. For normal apparel sizes, use `"sizes": ["S","M","L","XL"]`; these appear as buttons. For footwear or any product that needs a menu, use `"dropsizes": ["35","36","37","38"]` instead; these appear in a dropdown. Do not use both fields on the same product. A product with neither field does not require a size before adding to cart.
 
 The numeric `price` is stored in **kobo**. The site divides it by 100 and displays it as naira with two decimals, so `3000000` displays as `₦30,000.00`. You no longer need `priceLabel`; delete it if present. Use `"price": null` for a price-on-request item; it displays as `Price on request` on the product card and in the cart.
 
@@ -112,14 +109,14 @@ Where the buttons go: a home page category card opens that category at the top o
 
 ## Category files
 
-Each category has two files, named in `Categories/index.json`:
+Each category has one folder and one JSON file, named in `Categories/index.json`:
 
-- `"folder"` names both folders: `SiteEdit/<folder>/` (products and photos) and `SiteEdit/Categories/<folder>/`. Lowercased, it is also the name the site asks the backend for, so its spelling must match the first word of that category's `loadCategory(...)` line in the backend's `lib/catalog-data.js`. Capitals may differ.
-- `"file"` names both JSON files: `SiteEdit/<folder>/<file>` and `SiteEdit/Categories/<folder>/<file>`. Rename the two files together and change `"file"` to match. If `"file"` is missing, that category shows Temporarily Unavailable and the Vercel logs say so.
+- `"folder"` names the folder `SiteEdit/Categories/<folder>/`, which holds the JSON file and the category's photos. Lowercased, it is also the name the site asks the backend for, so its spelling must match the first word of that category's `loadCategory(...)` line in the backend's `lib/catalog-data.js`. Capitals may differ.
+- `"file"` names the JSON file: `SiteEdit/Categories/<folder>/<file>`. If you rename the file, change `"file"` to match. If `"file"` is missing, that category shows Temporarily Unavailable and the Vercel logs say so.
 
-`SiteEdit/Categories/<folder>/<file>` holds the category's words and home page card: `slug` (the page address), `label`, `title`, `description`, `image`, and the card's title and background colours (`titleColor`, `titleColorOpacity`, `backgroundColor`, `backgroundColorOpacity`). Each of these four says `"default"` to use `Home.json` → `collection` → `cards`, or holds the card's own value.
+The file has three parts, in this order. First come the category's words and home page card: `slug` (the page address), `label`, `title`, `description`, `image`, and the card's title and background colours (`titleColor`, `titleColorOpacity`, `backgroundColor`, `backgroundColorOpacity`). Each of these four says `"default"` to use `Home.json` → `collection` → `cards`, or holds the card's own value.
 
-`SiteEdit/<folder>/<file>` holds only the `products` list and one block called `categoryPageStyle`. Each product's `"id"` must match an `"id"` in the backend's CatalogEdit file exactly. Every setting in `categoryPageStyle` says `"default"`, which means it uses the same setting in `Home.json` → `categoryPages`; change that block to restyle every category page at once. To give one category its own look for a setting, replace `"default"` with a value in that category's file; only that setting, on that page, changes, and putting `"default"` back undoes it. A setting that is missing counts as `"default"`. A setting that says `"default"` in `Home.json` too keeps the site's built-in look. This applies to colours, opacities, fonts, sizes and words alike.
+Then comes the `products` list, and last a block called `categoryPageStyle`. Each product's `"id"` must match an `"id"` in the backend's CatalogEdit file exactly. Every setting in `categoryPageStyle` says `"default"`, which means it uses the same setting in `Home.json` → `categoryPages`; change that block to restyle every category page at once. To give one category its own look for a setting, replace `"default"` with a value in that category's file; only that setting, on that page, changes, and putting `"default"` back undoes it. A setting that is missing counts as `"default"`. A setting that says `"default"` in `Home.json` too keeps the site's built-in look. This applies to colours, opacities, fonts, sizes and words alike.
 
 
 ## Subcategories (groups inside a category page)
@@ -135,7 +132,7 @@ A category page can split its products into groups, each with its own heading. H
 ],
 ```
 
-2. In the category's products list, `SiteEdit/<folder>/<file>`, give each product the `key` of its subcategory, right under its `id`:
+2. In the same file's `products` list, give each product the `key` of its subcategory, right under its `id`:
 
 ```json
 {
@@ -190,9 +187,9 @@ A product sold in colours shows as ONE card with colour circles under the price.
 A colour can have shades, for example Red → Red, Wine, Crimson. The shades (names, ids, prices, sizes) are set in the backend's `CatalogEdit` file inside their colour; see example 4 in `CatalogEdit/variantTemplate`. A colour with shades is not sold itself, so to sell plain Red too, list it as a shade called Red. Here, each shade gets its photo and circle colour inside its colour, under the shade's id:
 
 ```json
-{ "id": "test-002-red", "image": "/SiteEdit/test/red.jpg", "swatch": "#ff0000", "shades": [
-  { "id": "test-002-red-red", "image": "/SiteEdit/test/red.jpg", "swatch": "#ff0000" },
-  { "id": "test-002-red-wine", "image": "/SiteEdit/test/wine.jpg", "swatch": "#722f37" }
+{ "id": "test-002-red", "image": "/SiteEdit/Categories/test/red.jpg", "swatch": "#ff0000", "shades": [
+  { "id": "test-002-red-red", "image": "/SiteEdit/Categories/test/red.jpg", "swatch": "#ff0000" },
+  { "id": "test-002-red-wine", "image": "/SiteEdit/Categories/test/wine.jpg", "swatch": "#722f37" }
 ] }
 ```
 
@@ -218,8 +215,8 @@ Extra photos go in a `gallery` list next to `image` in the category's products l
 
 ```json
 { "id": "body-wash-002-chamomile",
-  "image": "/SiteEdit/body-care/body_wash_example2.webp",
-  "gallery": ["/SiteEdit/body-care/body_wash_example3.jpg", "/SiteEdit/body-care/body_wash_example4.jpg"],
+  "image": "/SiteEdit/Categories/body-care/body_wash_example2.webp",
+  "gallery": ["/SiteEdit/Categories/body-care/body_wash_example3.jpg", "/SiteEdit/Categories/body-care/body_wash_example4.jpg"],
   "swatch": "#c6c500" }
 ```
 
