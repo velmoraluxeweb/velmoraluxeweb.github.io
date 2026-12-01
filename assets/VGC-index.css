@@ -638,4 +638,6 @@ html.gf-has-bg body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-
    pageBackgroundOpacity, or the category file's own) over the site background picture. The picture shows on a
    category page only where that opacity is below 1. This is separate from the home page Collection band
    (Home.json collection.backgroundColor / backgroundOpacity). */
-html.gf-has-bg main[data-gf-cat]:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:hsl(var(--background))}
+/* The Terms and Privacy pages do the same with the site's page background (Home.json basePalette >
+   pageBackgroundColor and pageBackgroundOpacity). */
+html.gf-has-bg main[data-gf-cat]:before,html.gf-has-bg main.gf-legal-page:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:hsl(var(--background))}
