@@ -9,6 +9,11 @@
   "folder": "mens",
   "backgroundColorOpacity": "default",
   "titleColorOpacity": "default",
+  "subcategories": [
+    { "key": "body-sprays", "label": "Body Sprays" },
+    { "key": "roll-ons", "label": "Roll-Ons" },
+    { "key": "oils", "label": "Fragrance Oils" }
+  ],
   "products": [
     {
       "id": "mens-cologne-001",

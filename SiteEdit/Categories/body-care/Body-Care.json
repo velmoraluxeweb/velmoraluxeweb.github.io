@@ -6,13 +6,13 @@
   "backgroundColor": "default",
   "description": "To anoint the soul's temple",
   "image": "/SiteEdit/Categories/body-care/body_care_example.jpeg",
+  "folder": "body-care",
+  "backgroundColorOpacity": "default",
+  "titleColorOpacity": "default",
   "subcategories": [
     { "key": "body-wash", "label": "Body Wash" },
     { "key": "body-lotion", "label": "Body Lotion" }
   ],
-  "folder": "body-care",
-  "backgroundColorOpacity": "default",
-  "titleColorOpacity": "default",
   "products": [
     {
       "id": "body-wash-001",
