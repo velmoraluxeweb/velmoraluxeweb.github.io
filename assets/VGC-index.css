@@ -641,3 +641,8 @@ html.gf-has-bg body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-
 /* The Terms and Privacy pages do the same with the site's page background (Home.json basePalette >
    pageBackgroundColor and pageBackgroundOpacity). */
 html.gf-has-bg main[data-gf-cat]:before,html.gf-has-bg main.gf-legal-page:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:hsl(var(--background))}
+/* The cart and payment-result pages cover the picture with the site's page background (Home.json basePalette >
+   pageBackgroundColor and pageBackgroundOpacity), the colour they showed before the picture was added; their
+   words are coloured for it. --gf-site-page-bg keeps the site value inside pages that set their own --background. */
+html{--gf-site-page-bg:var(--background)}
+html.gf-has-bg main.cart-page:before,html.gf-has-bg main.order-status-page:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:hsl(var(--gf-site-page-bg))}
