@@ -17,7 +17,7 @@
   },
   "basePalette": {
     "$comment": "BASE COLOURS for the whole site. Anything without its own colour below uses these. The cart and each category page can override them inside their own files.",
-    "backgroundImage": "vgc_background.webp",
+    "backgroundImage": "vgc_background-ivory.png",
     "pageBackgroundColor": "#4a5f44",
     "pageBackgroundOpacity": 1,
     "mainTextColor": "#3f4d46",
