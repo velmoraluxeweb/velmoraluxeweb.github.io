@@ -184,7 +184,7 @@
     "introFontSize": "default",
     "introColor": "#806670",
     "introOpacity": 1,
-    "heroImage": "/assets/vgc_hero.png"
+    "heroImage": "/assets/vgc_hero-ivory.png"
   },
   "marquee": {
     "$comment": "THE SCROLLING BANNER UNDER THE OPENING SECTION. 'items' are the words that scroll. bannerHeight: 'default' keeps today's height, or type a height such as 3rem.",
