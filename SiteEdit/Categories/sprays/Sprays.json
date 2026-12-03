@@ -9,24 +9,51 @@
   "folder": "sprays",
   "backgroundColorOpacity": "default",
   "titleColorOpacity": "default",
+  "subcategories": [
+    { "key": "womens", "label": "Women's" },
+    { "key": "mens", "label": "Men's" }
+  ],
   "products": [
     {
       "id": "spray-001",
+      "subcategory": "womens",
       "image": "/SiteEdit/Categories/sprays/red_diamond.avif",
       "gallery": [ "/SiteEdit/Categories/sprays/red_diamond_hand.jpeg" ]
     },
     {
       "id": "spray-002",
+      "subcategory": "womens",
       "image": "/SiteEdit/Categories/sprays/be_my_friend.webp"
     },
     {
       "id": "spray-003",
+      "subcategory": "womens",
       "image": "/SiteEdit/Categories/sprays/choco_musk_product.webp",
       "gallery": [ "/SiteEdit/Categories/sprays/choco_musk_scent_profile.webp" ]
     },
     {
       "id": "spray-004",
+      "subcategory": "womens",
       "image": "/SiteEdit/Categories/sprays/24K_white.webp"
+    },
+    {
+      "id": "cologne-001",
+      "subcategory": "mens",
+      "image": "/SiteEdit/Categories/sprays/asad_product.webp",
+      "gallery": [ "/SiteEdit/Categories/sprays/asad_hand.jpeg" ]
+    },
+    {
+      "id": "cologne-002",
+      "subcategory": "mens",
+      "variants": [
+        { "id": "cologne-002-black", "image": "/SiteEdit/Categories/sprays/boos-black.jpg", "swatch": "#000000" },
+        { "id": "cologne-002-white", "image": "/SiteEdit/Categories/sprays/boos-white.jpg", "swatch": "#FFFFFF" }
+      ]
+    },
+    {
+      "id": "cologne-003",
+      "subcategory": "mens",
+      "image": "/SiteEdit/Categories/sprays/afnan_9pm.webp"
     }
   ],
   "categoryPageStyle": {
