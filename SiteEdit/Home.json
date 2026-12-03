@@ -17,7 +17,7 @@
   },
   "basePalette": {
     "$comment": "BASE COLOURS for the whole site. Anything without its own colour below uses these. The cart and each category page can override them inside their own files.",
-    "backgroundImage": "vgc_background-ivory.png",
+    "backgroundImage": "/assets/vgc_background-ivory.webp",
     "pageBackgroundColor": "#4a5f44",
     "pageBackgroundOpacity": 1,
     "mainTextColor": "#3f4d46",
@@ -184,7 +184,7 @@
     "introFontSize": "default",
     "introColor": "#806670",
     "introOpacity": 1,
-    "heroImage": "/assets/vgc_hero-ivory.png"
+    "heroImage": "/assets/vgc_hero-ivory.webp"
   },
   "marquee": {
     "$comment": "THE SCROLLING BANNER UNDER THE OPENING SECTION. 'items' are the words that scroll. bannerHeight: 'default' keeps today's height, or type a height such as 3rem.",
@@ -219,7 +219,7 @@
       "spray-003",
       "mens-cologne-002"
     ],
-    "titleFrame": "assets/vgc_picks_plaque-ivory.png",
+    "titleFrame": "/assets/vgc_picks_plaque-ivory.webp",
     "titleText": "Grace's Picks",
     "titleFont": "default",
     "titleFontSize": "default",
