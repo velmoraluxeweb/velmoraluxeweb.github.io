@@ -11,7 +11,8 @@
   "titleColorOpacity": "default",
   "subcategories": [
     { "key": "womens", "label": "Women's" },
-    { "key": "mens", "label": "Men's" }
+    { "key": "mens", "label": "Men's" },
+    { "key": "unisex", "label": "Unisex" }
   ],
   "products": [
     {
@@ -33,8 +34,11 @@
     },
     {
       "id": "spray-004",
-      "subcategory": "womens",
-      "image": "/SiteEdit/Categories/sprays/24K_white.webp"
+      "subcategory": "unisex",
+      "variants": [
+        { "id": "spray-004-white", "image": "/SiteEdit/Categories/sprays/24K_white.webp", "swatch": "#FFFFFF" },
+        { "id": "spray-004-black", "image": "/SiteEdit/Categories/sprays/24K_black.webp", "swatch": "#000000" }
+      ]
     },
     {
       "id": "cologne-001",
