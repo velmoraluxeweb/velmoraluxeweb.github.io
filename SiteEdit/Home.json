@@ -109,8 +109,8 @@
     "backgroundOpacity": 0.878,
     "bottomLineColor": "#e5cfd5",
     "bottomLineOpacity": 1,
-    "$commentLogos": "THE LOGO PICTURE at the left of this bar: brandLogoImage is the Velmora GRACEFUL Concepts logo. It is a path to a picture in the repo, starting with / (for example /assets/vgc_logo.png). Transparent PNGs look best. The site shows exactly the picture named here, so check the spelling of the path.",
-    "brandLogoImage": "/assets/vgc_logo.png",
+    "$commentLogos": "THE LOGO PICTURE at the left of this bar: brandLogoImage is the Velmora GRACEFUL Concepts logo. It is a path to a picture in the repo, starting with / (for example /assets/vgc_logo.webp). Transparent PNG or WebP pictures look best; about 1000 pixels wide is plenty, since the logo shows small. The site shows exactly the picture named here, so check the spelling of the path.",
+    "brandLogoImage": "/assets/vgc_logo.webp",
     "links": {
       "$comment": "THE FOUR LINKS share one font, size and set of colours.",
       "homeText": "Home",
