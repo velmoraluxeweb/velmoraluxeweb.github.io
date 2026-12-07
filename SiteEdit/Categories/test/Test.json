@@ -5,14 +5,14 @@
   "titleColor": "default",
   "backgroundColor": "default",
   "description": "Labelled for cart and inventory testing",
-  "image": "/SiteEdit/Categories/test/noImage-error-test.jpg",
+  "image": "/assets/vgc_error.webp",
   "folder": "test",
   "backgroundColorOpacity": "default",
   "titleColorOpacity": "default",
   "products": [
     {
       "id": "test-001",
-      "image": "/SiteEdit/Categories/test/test.jpg"
+      "image": "/assets/vgc_error.webp"
     },
     {
       "id": "test-002",
@@ -36,7 +36,7 @@
     },
     {
       "id": "test-003",
-      "image": "/SiteEdit/Categories/test/test.jpg"
+      "image": "/assets/vgc_error.webp"
     }
   ],
   "categoryPageStyle": {
