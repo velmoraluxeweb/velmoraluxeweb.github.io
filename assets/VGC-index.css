@@ -646,3 +646,17 @@ html.gf-has-bg main[data-gf-cat]:before,html.gf-has-bg main.gf-legal-page:before
    words are coloured for it. --gf-site-page-bg keeps the site value inside pages that set their own --background. */
 html{--gf-site-page-bg:var(--background)}
 html.gf-has-bg main.cart-page:before,html.gf-has-bg main.order-status-page:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:hsl(var(--gf-site-page-bg))}
+
+/* Quilted pattern overlay with gold buttons (Home.json quiltPattern). assets/VGC-quilt.js draws the quilt and sets
+   --gf-quilt-wide / --gf-quilt-phone (and their sizes) plus one class per area that is switched on. The quilt lies
+   over each area's own page colour, under its words and cards. Phones (700px wide or less) use the phone look. */
+html{--gf-quilt:var(--gf-quilt-wide,none);--gf-quilt-size:var(--gf-quilt-wide-size,110px)}
+@media(max-width:700px){html{--gf-quilt:var(--gf-quilt-phone,none);--gf-quilt-size:var(--gf-quilt-phone-size,70px)}}
+/* Home page bands: a full-screen-wide layer just above each band's colour. The home page clips it at the screen edge. */
+html.gf-quilt-picks #picks:after,html.gf-quilt-collection #collection:after,html.gf-quilt-about #about:after,html.gf-quilt-contact #contact:after{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;z-index:-1;pointer-events:none;background-image:var(--gf-quilt);background-size:var(--gf-quilt-size) auto;background-position:center top;background-repeat:repeat}
+html.gf-quilt-collection #collection:after{top:calc(0px - var(--gf-bar-md));bottom:calc(0px - var(--gf-bar-md))}
+main:has(> #picks,> #collection,> #about,> #contact){overflow-x:clip}
+/* Category, Terms/Privacy, cart and payment-result pages: the quilt joins their fixed page-colour layer. */
+html.gf-has-bg.gf-quilt-cat main[data-gf-cat]:before,html.gf-has-bg.gf-quilt-legal main.gf-legal-page:before,html.gf-has-bg.gf-quilt-cart main.cart-page:before,html.gf-has-bg.gf-quilt-cart main.order-status-page:before{background-image:var(--gf-quilt);background-size:var(--gf-quilt-size) auto;background-position:center top;background-repeat:repeat}
+/* Page-not-found screen. */
+html.gf-quilt-nf main.not-found{background-image:var(--gf-quilt);background-size:var(--gf-quilt-size) auto;background-position:center top;background-repeat:repeat}

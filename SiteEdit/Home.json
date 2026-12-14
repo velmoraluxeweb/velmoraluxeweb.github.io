@@ -41,6 +41,32 @@
     "textOnAccentColor": "#3f4d46",
     "textOnAccentOpacity": 1
   },
+  "quiltPattern": {
+    "$comment": "QUILTED PATTERN WITH GOLD BUTTONS laid over the green page colour (pageBackgroundColor), like a buttoned cushion. enabled: true shows it, false hides it everywhere. opacity: how strongly the quilt shows, from 0 (invisible) to 1 (full strength). size: the width of one diamond, such as 110px (24px to 400px). cushionShade: how deep the cushions look, from 0 (flat) to 1 (deep). The phone settings are used on screens 700px wide or less; phoneOpacity 'default' uses opacity. lineColor/lineOpacity: the gold piping between the cushions. buttonColor is the main gold of the buttons, buttonHighlightColor their shine and buttonShadowColor their dark edge; buttonOpacity 'default' uses opacity, or give a number to keep the buttons brighter (or fainter) than the cushions. areas: write true or false for each place: picks (Grace's Picks), collection (the band with the roses picture), about, contact, categoryPages, legalPages (Terms and Privacy), cartPages (cart and payment result), notFound (page-not-found screen).",
+    "enabled": true,
+    "opacity": 0.6,
+    "size": "110px",
+    "cushionShade": 0.8,
+    "phoneOpacity": "default",
+    "phoneSize": "70px",
+    "phoneCushionShade": 0.6,
+    "lineColor": "#c9a23a",
+    "lineOpacity": 1,
+    "buttonColor": "#d4a937",
+    "buttonHighlightColor": "#fff1b8",
+    "buttonShadowColor": "#6e500d",
+    "buttonOpacity": "default",
+    "areas": {
+      "picks": true,
+      "collection": false,
+      "about": true,
+      "contact": true,
+      "categoryPages": true,
+      "legalPages": true,
+      "cartPages": true,
+      "notFound": true
+    }
+  },
   "otherButtons": {
     "$comment": "COLOURS FOR ANY BUTTON THAT HAS NO SETTINGS OF ITS OWN (for example on the page-not-found screen). The cart, payment and category buttons are edited in their own files.",
     "font": "default",
