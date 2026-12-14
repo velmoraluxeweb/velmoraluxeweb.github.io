@@ -577,7 +577,7 @@
     }
   },
   "about": {
-    "$comment": "Background colour for this section (the band across the whole screen; \"default\" = basePalette.pageBackgroundColor, opacity 0 lets the background picture show through). THE ABOUT SECTION: the gold-bar arch window with its picture and small note card on the left, story on the right. 'paragraphs' is a list of paragraphs (they share one font, size and colour). The note card shows noteText and noteSmallText; leave both \"\" to hide it.",
+    "$comment": "Background colour for this section (the band across the whole screen; \"default\" = basePalette.pageBackgroundColor, opacity 0 lets the background picture show through). THE ABOUT SECTION: the gold-bar arch window with its picture and small note card on the left, story on the right. textCardBackgroundColor / textCardOpacity: the card behind the story words (\"default\" = the Contact panel colour; opacity 0 removes the card). 'paragraphs' is a list of paragraphs (they share one font, size and colour). The note card shows noteText and noteSmallText; leave both \"\" to hide it.",
     "backgroundColor": "default",
     "backgroundOpacity": 1,
     "eyebrowText": "A little about us",
@@ -608,6 +608,8 @@
     "signatureFontSize": "default",
     "signatureColor": "#b54863",
     "signatureOpacity": 1,
+    "textCardBackgroundColor": "default",
+    "textCardOpacity": 1,
     "image": "/assets/header_pink_rose1.jpg",
     "imageAlt": "A blush pink rose, the signature flower of Velmora GRACEFUL Concepts",
     "portraitFrameBackgroundColor": "#f0e0e4",

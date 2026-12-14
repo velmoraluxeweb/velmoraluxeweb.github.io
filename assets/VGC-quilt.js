@@ -2,7 +2,10 @@
    Reads the settings, draws one repeat of the quilt as an SVG picture, and hands it to the stylesheet
    (VGC-index.css, block "Quilted pattern overlay") through CSS variables on <html>. Each area that is
    switched on gets a class on <html> (gf-quilt-picks, gf-quilt-about, ...). Screens 700px wide or less
-   use the phone size and shade. If the file can't be read, the site simply shows no quilt. */
+   use the phone size and shade. If the file can't be read, the site simply shows no quilt.
+   The home page bands are separate layers, so each one is shifted by its distance from the top of the page
+   (--gf-quilt-y) to keep the diamonds lined up from one band to the next.
+   Also: the About words' background card (Home.json about.textCardBackgroundColor / textCardOpacity). */
 (function () {
   var DEFAULTS = {
     enabled: true,
@@ -119,8 +122,44 @@
     });
   }
 
+  function hexRgba(hex, a) {
+    var n = parseInt(hex.slice(1), 16);
+    return "rgba(" + (n >> 16) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + a + ")";
+  }
+  function applyAboutCard(home) {
+    var a = (home && home.about) || {}, root = document.documentElement;
+    var contact = (home && home.contact) || {};
+    var c = colour(a.textCardBackgroundColor, colour(contact.panelBackgroundColor, "#3f4d46"));
+    var op = num(a.textCardOpacity, 1, 0, 1);
+    root.style.setProperty("--gf-about-card", hexRgba(c, op));
+    root.classList.toggle("gf-about-card", op > 0);
+  }
+
+  var BANDS = ["picks", "collection", "about", "contact"], pending = false;
+  function alignBands() {
+    pending = false;
+    BANDS.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var y = Math.round(el.getBoundingClientRect().top + window.scrollY);
+      var v = -y + "px";
+      if (el.style.getPropertyValue("--gf-quilt-y") !== v) el.style.setProperty("--gf-quilt-y", v);
+    });
+  }
+  function queueAlign() {
+    if (!pending) { pending = true; requestAnimationFrame(alignBands); }
+  }
+  function startAligning() {
+    if (window.ResizeObserver) new ResizeObserver(queueAlign).observe(document.body);
+    if (window.MutationObserver) new MutationObserver(queueAlign).observe(document.body, { childList: true, subtree: true });
+    window.addEventListener("resize", queueAlign);
+    window.addEventListener("load", queueAlign);
+    queueAlign();
+  }
+  if (document.body) startAligning(); else document.addEventListener("DOMContentLoaded", startAligning);
+
   fetch("/SiteEdit/Home.json", { cache: "no-store" })
     .then(function (r) { return r.json(); })
-    .then(apply)
+    .then(function (home) { applyAboutCard(home); apply(home); })
     .catch(function () {});
 })();
