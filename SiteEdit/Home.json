@@ -67,6 +67,11 @@
       "notFound": true
     }
   },
+  "darkCards": {
+    "$comment": "THE DARK GREEN CARDS behind words (the About words, the Contact panel and the empty-cart card). cornerBevel: how much each corner is cut off, such as 14px (0px for square corners). edgeFade: how soft the edges are, such as 6px (0px for a sharp edge). Sizes can be px, rem or em.",
+    "cornerBevel": "14px",
+    "edgeFade": "6px"
+  },
   "otherButtons": {
     "$comment": "COLOURS FOR ANY BUTTON THAT HAS NO SETTINGS OF ITS OWN (for example on the page-not-found screen). The cart, payment and category buttons are edited in their own files.",
     "font": "default",

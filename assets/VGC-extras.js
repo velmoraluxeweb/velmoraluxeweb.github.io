@@ -1,4 +1,9 @@
-/* Quilted pattern overlay with gold buttons (SiteEdit/Home.json > quiltPattern).
+/* Small additions that sit outside the main site bundle (VGC-index.js):
+   - the quilted pattern overlay (Home.json > quiltPattern), below;
+   - the About words' card and the shared look of the dark green cards (Home.json > about, darkCards);
+   - the empty-cart circle and its arched card (Cart.json > emptyCart).
+
+   Quilted pattern overlay with gold buttons (SiteEdit/Home.json > quiltPattern).
    Reads the settings, draws one repeat of the quilt as an SVG picture, and hands it to the stylesheet
    (VGC-index.css, block "Quilted pattern overlay") through CSS variables on <html>. Each area that is
    switched on gets a class on <html> (gf-quilt-picks, gf-quilt-about, ...). Screens 700px wide or less
@@ -158,8 +163,33 @@
   }
   if (document.body) startAligning(); else document.addEventListener("DOMContentLoaded", startAligning);
 
-  fetch("/SiteEdit/Home.json", { cache: "no-store" })
-    .then(function (r) { return r.json(); })
-    .then(function (home) { applyAboutCard(home); apply(home); })
+  function cssLength(v, d) {
+    return typeof v === "string" && /^\d+(\.\d+)?(px|rem|em)$/.test(v.trim()) ? v.trim() : d;
+  }
+  /* Dark green cards (About words, Contact panel, empty-cart card): cut corners and soft edges. */
+  function applyDarkCards(home) {
+    var d = (home && home.darkCards) || {}, root = document.documentElement;
+    root.style.setProperty("--gf-dcard-bevel", cssLength(d.cornerBevel, "14px"));
+    root.style.setProperty("--gf-dcard-fade", cssLength(d.edgeFade, "6px"));
+  }
+  /* Empty cart: the words in the circle, the circle's inside colour, and the arched card behind it all. */
+  function applyEmptyCart(home, cart) {
+    var e = (cart && cart.emptyCart) || {}, root = document.documentElement;
+    var contact = (home && home.contact) || {};
+    var text = typeof e.markText === "string" ? e.markText.slice(0, 4) : "VG";
+    root.style.setProperty("--gf-empty-mark-text", JSON.stringify(text));
+    var mb = colour(e.markBackgroundColor, "#fff8f4");
+    root.style.setProperty("--gf-empty-mark-bg", hexRgba(mb, num(e.markBackgroundOpacity, 1, 0, 1)));
+    var cc = colour(e.cardBackgroundColor, colour(contact.panelBackgroundColor, "#3f4d46"));
+    var co = num(e.cardOpacity, 1, 0, 1);
+    root.style.setProperty("--gf-empty-card", hexRgba(cc, co));
+    root.classList.toggle("gf-empty-card", co > 0);
+  }
+
+  var homeP = fetch("/SiteEdit/Home.json", { cache: "no-store" }).then(function (r) { return r.json(); });
+  var cartP = fetch("/SiteEdit/Cart.json", { cache: "no-store" }).then(function (r) { return r.json(); });
+  homeP.then(function (home) { applyAboutCard(home); applyDarkCards(home); apply(home); }).catch(function () {});
+  Promise.all([homeP.catch(function () { return {}; }), cartP])
+    .then(function (both) { applyEmptyCart(both[0], both[1]); })
     .catch(function () {});
 })();
