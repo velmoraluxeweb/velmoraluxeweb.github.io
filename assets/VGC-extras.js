@@ -170,7 +170,7 @@
   function applyDarkCards(home) {
     var d = (home && home.darkCards) || {}, root = document.documentElement;
     root.style.setProperty("--gf-dcard-bevel", cssLength(d.cornerBevel, "14px"));
-    root.style.setProperty("--gf-dcard-fade", cssLength(d.edgeFade, "6px"));
+    root.style.setProperty("--gf-dcard-fade", cssLength(d.edgeFade, "2px"));
   }
   /* Empty cart: the words in the circle, the circle's inside colour, and the arched card behind it all. */
   function applyEmptyCart(home, cart) {
