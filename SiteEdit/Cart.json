@@ -34,7 +34,9 @@
     "textOnAccentOpacity": 1
   },
   "cartHeading": {
-    "$comment": "TOP OF THE CART PAGE. Small label and big title on the left, the Continue shopping button on the right.",
+    "$comment": "TOP OF THE CART PAGE. Small label and big title on the left, the Continue shopping button on the right. cardBackgroundColor: the dark card behind the small label and title ('default' = the Contact panel colour in Home.json); cardOpacity 0 removes it. Its rounded corners and soft edges come from Home.json darkCards.",
+    "cardBackgroundColor": "default",
+    "cardOpacity": 1,
     "smallLabelText": "Your style",
     "smallLabelFont": "default",
     "smallLabelFontSize": "default",
@@ -432,7 +434,7 @@
   "pickupRequiredMessage": "Please choose a pickup location.",
   "areasUnavailableMessage": "Pickup and delivery options are unavailable right now. Please try again shortly.",
   "emptyCart": {
-    "$comment": "WHAT CUSTOMERS SEE WHEN THE CART IS EMPTY. markText: the letters in the gold circle (up to 4, such as VG); markColor is their colour and markBackgroundColor the inside of the circle. cardBackgroundColor: the arched card that rises above the circle and holds the words ('default' = the Contact panel colour in Home.json); cardOpacity 0 removes the card. Its cut corners and soft edges come from Home.json darkCards.",
+    "$comment": "WHAT CUSTOMERS SEE WHEN THE CART IS EMPTY. markText: the letters in the gold circle (up to 4, such as VG); markColor is their colour and markBackgroundColor the inside of the circle. cardBackgroundColor: the arched card that rises above the circle and holds the words ('default' = the Contact panel colour in Home.json); cardOpacity 0 removes the card. Its rounded corners and soft edges come from Home.json darkCards.",
     "headingText": "A little space for something lovely.",
     "headingFont": "default",
     "headingFontSize": "default",

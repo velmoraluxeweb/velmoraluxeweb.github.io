@@ -1,7 +1,7 @@
 /* Small additions that sit outside the main site bundle (VGC-index.js):
    - the quilted pattern overlay (Home.json > quiltPattern), below;
    - the About words' card and the shared look of the dark green cards (Home.json > about, darkCards);
-   - the empty-cart circle and its arched card (Cart.json > emptyCart).
+   - the empty-cart circle and its arched card (Cart.json > emptyCart), and the cart heading's card (Cart.json > cartHeading).
 
    Quilted pattern overlay with gold buttons (SiteEdit/Home.json > quiltPattern).
    Reads the settings, draws one repeat of the quilt as an SVG picture, and hands it to the stylesheet
@@ -166,10 +166,10 @@
   function cssLength(v, d) {
     return typeof v === "string" && /^\d+(\.\d+)?(px|rem|em)$/.test(v.trim()) ? v.trim() : d;
   }
-  /* Dark green cards (About words, Contact panel, empty-cart card): cut corners and soft edges. */
+  /* Dark green cards (About words, Contact panel, cart heading, empty-cart card): rounded corners and soft edges. */
   function applyDarkCards(home) {
     var d = (home && home.darkCards) || {}, root = document.documentElement;
-    root.style.setProperty("--gf-dcard-bevel", cssLength(d.cornerBevel, "14px"));
+    root.style.setProperty("--gf-dcard-radius", cssLength(d.cornerRadius, "14px"));
     root.style.setProperty("--gf-dcard-fade", cssLength(d.edgeFade, "2px"));
   }
   /* Empty cart: the words in the circle, the circle's inside colour, and the arched card behind it all. */
@@ -184,6 +184,11 @@
     var co = num(e.cardOpacity, 1, 0, 1);
     root.style.setProperty("--gf-empty-card", hexRgba(cc, co));
     root.classList.toggle("gf-empty-card", co > 0);
+    var h = (cart && cart.cartHeading) || {};
+    var hc = colour(h.cardBackgroundColor, colour(contact.panelBackgroundColor, "#3f4d46"));
+    var ho = num(h.cardOpacity, 1, 0, 1);
+    root.style.setProperty("--gf-cart-heading-card", hexRgba(hc, ho));
+    root.classList.toggle("gf-cart-heading-card", ho > 0);
   }
 
   var homeP = fetch("/SiteEdit/Home.json", { cache: "no-store" }).then(function (r) { return r.json(); });
