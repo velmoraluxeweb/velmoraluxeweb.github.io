@@ -16,6 +16,36 @@
   ],
   "products": [
     {
+      "id": "spray-005",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/lattafa-yara-candy.webp"
+    },
+    {
+      "id": "spray-006",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/lattafa-sherosa.webp"
+    },
+    {
+      "id": "spray-007",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/uhf-cloud_candy.webp"
+    },
+    {
+      "id": "spray-008",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/uhf-rifaaqat.webp"
+    },
+    {
+      "id": "spray-009",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/b4u.webp"
+    },
+    {
+      "id": "spray-010",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/girl_of_now.jpeg"
+    },
+    {
       "id": "spray-001",
       "subcategory": "womens",
       "image": "/SiteEdit/Categories/sprays/red_diamond.avif",
