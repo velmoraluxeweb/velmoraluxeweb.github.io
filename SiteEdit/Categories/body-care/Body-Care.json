@@ -15,6 +15,11 @@
   ],
   "products": [
     {
+      "id": "body-wash-001",
+      "subcategory": "body-wash",
+      "image": "/SiteEdit/Categories/body-care/kuu_salt_scrub-tumeric.webp"
+    },
+    {
       "id": "body-lotion-001",
       "subcategory": "body-lotion",
       "image": "/SiteEdit/Categories/body-care/beauty_polish_half_cast.webp"
@@ -23,6 +28,36 @@
       "id": "body-lotion-002",
       "subcategory": "body-lotion",
       "image": "/SiteEdit/Categories/body-care/glow_bliss.webp"
+    },
+    {
+      "id": "body-lotion-003",
+      "subcategory": "body-lotion",
+      "image": "/SiteEdit/Categories/body-care/facefacts_vitamin_c.webp"
+    },
+    {
+      "id": "body-lotion-004",
+      "subcategory": "body-lotion",
+      "image": "/SiteEdit/Categories/body-care/skin_perfection_half_cast.webp"
+    },
+    {
+      "id": "body-lotion-005",
+      "subcategory": "body-lotion",
+      "image": "/SiteEdit/Categories/body-care/nbw_nedy_skin-vitamin_c_turmeric.webp"
+    },
+    {
+      "id": "body-lotion-006",
+      "subcategory": "body-lotion",
+      "image": "/SiteEdit/Categories/body-care/smooth_diamond_half_cast.webp"
+    },
+    {
+      "id": "body-lotion-007",
+      "subcategory": "body-lotion",
+      "image": "/SiteEdit/Categories/body-care/smooth_diamond_gluta_terminal_white.webp"
+    },
+    {
+      "id": "body-lotion-008",
+      "subcategory": "body-lotion",
+      "image": "/SiteEdit/Categories/body-care/majesty_5d_asian.webp"
     }
   ],
   "categoryPageStyle": {
