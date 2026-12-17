@@ -15,80 +15,14 @@
   ],
   "products": [
     {
-      "id": "body-wash-001",
-      "subcategory": "body-wash",
-      "image": "/SiteEdit/Categories/body-care/body_wash_example1.webp"
-    },
-    {
-      "id": "body-wash-002",
-      "subcategory": "body-wash",
-      "variants": [
-        { "id": "body-wash-002-chamomile", "image": "/SiteEdit/Categories/body-care/body_wash_example2.webp", "gallery": [ "/SiteEdit/Categories/body-care/body_wash_example3.jpg", "/SiteEdit/Categories/body-care/body_wash_example4.jpg", "/SiteEdit/Categories/body-care/body_wash_example5.jpg" ], "swatch": "#c6c500" },
-        { "id": "body-wash-002-green-tea", "image": "/SiteEdit/Categories/body-care/body_wash_example2.webp", "swatch": "#11a200" }
-      ]
-    },
-    {
-      "id": "body-wash-003",
-      "subcategory": "body-wash",
-      "image": "/SiteEdit/Categories/body-care/bioderma_body_wash.avif"
-    },
-    {
-      "id": "body-wash-004",
-      "subcategory": "body-wash",
-      "image": "/SiteEdit/Categories/body-care/arden_shower_gel.avif"
-    },
-    {
-      "id": "body-wash-005",
-      "subcategory": "body-wash",
-      "image": "/SiteEdit/Categories/body-care/svr_shower_gel.avif"
-    },
-    {
-      "id": "body-wash-006",
-      "subcategory": "body-wash",
-      "image": "/SiteEdit/Categories/body-care/svr_wash.avif"
-    },
-    {
-      "id": "body-wash-007",
-      "subcategory": "body-wash",
-      "image": "/SiteEdit/Categories/body-care/nuxe_shower_gel.avif"
-    },
-    {
-      "id": "body-wash-008",
-      "subcategory": "body-wash",
-      "variants": [
-        { "id": "body-wash-008-red", "image": "/SiteEdit/Categories/body-care/rg_shower_gel-red.avif", "swatch": "#CC1111" },
-        { "id": "body-wash-008-cedar", "image": "/SiteEdit/Categories/body-care/rg_shower_gel-cedar.avif", "swatch": "#BAB50E" }
-      ]
-    },
-    {
       "id": "body-lotion-001",
       "subcategory": "body-lotion",
-      "image": "/SiteEdit/Categories/body-care/body_care_example.jpeg"
+      "image": "/SiteEdit/Categories/body-care/beauty_polish_half_cast.webp"
     },
     {
       "id": "body-lotion-002",
       "subcategory": "body-lotion",
-      "image": "/SiteEdit/Categories/body-care/cosrx_lotion.avif"
-    },
-    {
-      "id": "body-lotion-003",
-      "subcategory": "body-lotion",
-      "image": "/SiteEdit/Categories/body-care/cerave_lotion.avif"
-    },
-    {
-      "id": "body-lotion-004",
-      "subcategory": "body-lotion",
-      "image": "/SiteEdit/Categories/body-care/arden_cream.avif"
-    },
-    {
-      "id": "body-lotion-005",
-      "subcategory": "body-lotion",
-      "image": "/SiteEdit/Categories/body-care/clarins_moist.avif"
-    },
-    {
-      "id": "body-lotion-006",
-      "subcategory": "body-lotion",
-      "image": "/SiteEdit/Categories/body-care/clarins_lotion.avif"
+      "image": "/SiteEdit/Categories/body-care/glow_bliss.webp"
     }
   ],
   "categoryPageStyle": {

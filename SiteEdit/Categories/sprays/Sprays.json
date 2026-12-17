@@ -46,6 +46,11 @@
       "image": "/SiteEdit/Categories/sprays/girl_of_now.jpeg"
     },
     {
+      "id": "spray-012",
+      "subcategory": "womens",
+      "image": "/SiteEdit/Categories/sprays/orchid_of_love.webp"
+    },
+    {
       "id": "spray-001",
       "subcategory": "womens",
       "image": "/SiteEdit/Categories/sprays/red_diamond.avif",
@@ -71,6 +76,11 @@
       ]
     },
     {
+      "id": "spray-011",
+      "subcategory": "unisex",
+      "image": "/SiteEdit/Categories/sprays/serenity.webp"
+    },
+    {
       "id": "cologne-001",
       "subcategory": "mens",
       "image": "/SiteEdit/Categories/sprays/asad_product.webp",
@@ -88,6 +98,11 @@
       "id": "cologne-003",
       "subcategory": "mens",
       "image": "/SiteEdit/Categories/sprays/afnan_9pm.webp"
+    },
+    {
+      "id": "cologne-004",
+      "subcategory": "mens",
+      "image": "/SiteEdit/Categories/sprays/hummer_code.webp"
     }
   ],
   "categoryPageStyle": {
