@@ -63,17 +63,14 @@
     },
     {
       "id": "spray-003",
-      "subcategory": "womens",
+      "subcategory": "unisex",
       "image": "/SiteEdit/Categories/sprays/choco_musk_product.webp",
       "gallery": [ "/SiteEdit/Categories/sprays/choco_musk_scent_profile.webp" ]
     },
     {
       "id": "spray-004",
       "subcategory": "unisex",
-      "variants": [
-        { "id": "spray-004-white", "image": "/SiteEdit/Categories/sprays/24K_white.webp", "swatch": "#FFFFFF" },
-        { "id": "spray-004-black", "image": "/SiteEdit/Categories/sprays/24K_black.webp", "swatch": "#000000" }
-      ]
+      "image": "/SiteEdit/Categories/sprays/24K_white.webp"
     },
     {
       "id": "spray-011",
