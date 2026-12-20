@@ -664,11 +664,11 @@ html.gf-quilt-nf main.not-found{background-image:var(--gf-quilt);background-size
    panel colour, textCardOpacity 0 hides the card). Only the words: the rose window stays on the band. */
 html.gf-about-card #about .story-copy{--gf-dc:var(--gf-about-card,hsl(var(--gf-contact-bg,var(--foreground))));padding:clamp(2rem,5vw,4.5rem)}
 /* Dark green cards (About words, Contact panel, cart heading, empty-cart card): the colour is painted on a :before
-   layer with rounded corners (Home.json darkCards.cornerRadius) and softened edges (darkCards.edgeFade), so the words
-   stay sharp. */
+   layer with rounded corners (Home.json darkCards.cornerRadius) and a drop shadow that grows with the screen
+   (darkCards.shadowOpacity, 0 = none). */
 #about .story-copy,#contact .contact-panel,.cart-page .empty-state,.cart-page-heading>div:first-child{position:relative;isolation:isolate}
 #contact .contact-panel{--gf-dc:hsl(var(--gf-contact-bg,var(--foreground)));background:none}
-html.gf-about-card #about .story-copy:before,#contact .contact-panel:before,html.gf-cart-heading-card .cart-page-heading>div:first-child:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--gf-dc);border-radius:var(--gf-dcard-radius,14px);filter:blur(var(--gf-dcard-fade,2px))}
+html.gf-about-card #about .story-copy:before,#contact .contact-panel:before,html.gf-cart-heading-card .cart-page-heading>div:first-child:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--gf-dc);border-radius:var(--gf-dcard-radius,14px);box-shadow:0 clamp(3px,.55vw,9px) clamp(12px,2.2vw,30px) clamp(-3px,-.2vw,-1px) rgba(0,0,0,var(--gf-dcard-shadow,.45)),0 1px clamp(2px,.3vw,4px) rgba(0,0,0,calc(var(--gf-dcard-shadow,.45)*.6))}
 /* Cart heading (Cart.json cartHeading.cardBackgroundColor / cardOpacity): a card behind the small label and "Your cart." only. */
 html.gf-cart-heading-card .cart-page-heading>div:first-child{--gf-dc:var(--gf-cart-heading-card);width:fit-content;max-width:100%;padding:clamp(1.25rem,3vw,2rem) clamp(1.5rem,4vw,2.75rem) clamp(1.5rem,3.5vw,2.4rem)}
 /* Empty cart (Cart.json emptyCart): the circle shows markText (built-in "VG") on markBackgroundColor, and an arched
@@ -677,6 +677,6 @@ html.gf-cart-heading-card .cart-page-heading>div:first-child{--gf-dc:var(--gf-ca
 .cart-page .empty-state-mark{width:5rem;height:5rem;font-size:0;background:var(--gf-empty-mark-bg,#fff8f4);margin-bottom:1.4rem}
 .cart-page .empty-state-mark:before{content:var(--gf-empty-mark-text,"VG");position:absolute;inset:0;display:grid;place-items:center;font-size:1.9rem;letter-spacing:-.02em;line-height:1}
 html.gf-empty-card .cart-page .empty-state{padding:6rem 1rem 5rem;container-type:inline-size}
-html.gf-empty-card .cart-page .empty-state:before{content:"";position:absolute;z-index:-1;pointer-events:none;top:4rem;bottom:2.5rem;left:50%;--gf-ew:min(31rem,calc(100cqw - 1rem));--r:var(--gf-dcard-radius,14px);width:var(--gf-ew);transform:translateX(-50%);background:var(--gf-empty-card);border-radius:calc(var(--gf-ew)/2) calc(var(--gf-ew)/2) var(--r) var(--r)/calc(var(--gf-ew)/2) calc(var(--gf-ew)/2) var(--r) var(--r);filter:blur(var(--gf-dcard-fade,2px))}
+html.gf-empty-card .cart-page .empty-state:before{content:"";position:absolute;z-index:-1;pointer-events:none;top:4rem;bottom:2.5rem;left:50%;--gf-ew:min(31rem,calc(100cqw - 1rem));--r:var(--gf-dcard-radius,14px);width:var(--gf-ew);transform:translateX(-50%);background:var(--gf-empty-card);border-radius:calc(var(--gf-ew)/2) calc(var(--gf-ew)/2) var(--r) var(--r)/calc(var(--gf-ew)/2) calc(var(--gf-ew)/2) var(--r) var(--r);box-shadow:0 clamp(3px,.55vw,9px) clamp(12px,2.2vw,30px) clamp(-3px,-.2vw,-1px) rgba(0,0,0,var(--gf-dcard-shadow,.45)),0 1px clamp(2px,.3vw,4px) rgba(0,0,0,calc(var(--gf-dcard-shadow,.45)*.6))}
 html.gf-empty-card .cart-page .empty-state h2,html.gf-empty-card .cart-page .empty-state p{max-width:min(22rem,calc(100% - 3rem));margin-left:auto;margin-right:auto}
 html.gf-empty-card .cart-page .empty-state p{margin-bottom:0}

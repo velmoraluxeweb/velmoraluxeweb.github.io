@@ -166,11 +166,11 @@
   function cssLength(v, d) {
     return typeof v === "string" && /^\d+(\.\d+)?(px|rem|em)$/.test(v.trim()) ? v.trim() : d;
   }
-  /* Dark green cards (About words, Contact panel, cart heading, empty-cart card): rounded corners and soft edges. */
+  /* Dark green cards (About words, Contact panel, cart heading, empty-cart card): rounded corners and a drop shadow. */
   function applyDarkCards(home) {
     var d = (home && home.darkCards) || {}, root = document.documentElement;
     root.style.setProperty("--gf-dcard-radius", cssLength(d.cornerRadius, "14px"));
-    root.style.setProperty("--gf-dcard-fade", cssLength(d.edgeFade, "2px"));
+    root.style.setProperty("--gf-dcard-shadow", num(d.shadowOpacity, 0.45, 0, 1));
   }
   /* Empty cart: the words in the circle, the circle's inside colour, and the arched card behind it all. */
   function applyEmptyCart(home, cart) {

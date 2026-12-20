@@ -68,9 +68,9 @@
     }
   },
   "darkCards": {
-    "$comment": "THE DARK GREEN CARDS behind words (the About words, the Contact panel, the cart page heading and the empty-cart card). cornerRadius: how rounded each corner is, such as 14px (0px for square corners). edgeFade: how soft the edges are, such as 2px (0px for a sharp edge). Sizes can be px, rem or em.",
+    "$comment": "THE DARK GREEN CARDS behind words (the About words, the Contact panel, the cart page heading and the empty-cart card). cornerRadius: how rounded each corner is, such as 14px (0px for square corners). shadowOpacity: how dark the shadow under each card is, from 0 (no shadow) to 1; its size grows a little on bigger screens. Sizes can be px, rem or em.",
     "cornerRadius": "14px",
-    "edgeFade": "2px"
+    "shadowOpacity": 0.45
   },
   "otherButtons": {
     "$comment": "COLOURS FOR ANY BUTTON THAT HAS NO SETTINGS OF ITS OWN (for example on the page-not-found screen). The cart, payment and category buttons are edited in their own files.",
